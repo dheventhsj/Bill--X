@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>StockX - SRM Canteen</title>
+</head>
+<body>
+
+<h1>🍽️ StockX - SRM Canteen</h1>
+
+<h3>Add Dish</h3>
+<input id="name" placeholder="Dish Name"><br>
+<input id="quantity" type="number" placeholder="Quantity"><br>
+<input id="price" type="number" placeholder="Price"><br>
+<button onclick="addDish()">Add</button>
+
+<h3>Summary</h3>
+<button onclick="getSummary()">Get Summary</button>
+<p id="summary"></p>
+
+<script>
+function addDish() {
+    fetch("http://127.0.0.1:5000/add_dish", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({
+            name: document.getElementById("name").value,
+            quantity: parseInt(document.getElementById("quantity").value),
+            price: parseFloat(document.getElementById("price").value)
+        })
+    })
+    .then(res => res.json())
+    .then(data => alert(data.message));
+}
+
+function getSummary() {
+    fetch("http://127.0.0.1:5000/summary")
+    .then(res => res.json())
+    .then(data => {
+        document.getElementById("summary").innerText =
+            "Total Items Sold: " + data.total_items_sold +
+            " | Revenue: ₹" + data.total_revenue;
+    });
+}
+</script>
+
+</body>
+</html>
