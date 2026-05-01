@@ -1,1 +1,105 @@
-{"dishes": []}
+{
+  "dishes": [
+    {"name": "Plain Idli", "quantity": 45, "price": 20},
+    {"name": "Mini Idli", "quantity": 30, "price": 25},
+    {"name": "Ghee Idli", "quantity": 28, "price": 30},
+    {"name": "Masala Dosa", "quantity": 50, "price": 40},
+    {"name": "Butter Dosa", "quantity": 35, "price": 45},
+    {"name": "Ghee Roast Dosa", "quantity": 40, "price": 50},
+    {"name": "Plain Dosa", "quantity": 32, "price": 35},
+    {"name": "Onion Dosa", "quantity": 38, "price": 45},
+    {"name": "Cheese Dosa", "quantity": 27, "price": 60},
+    {"name": "Paneer Dosa", "quantity": 25, "price": 70},
+
+    {"name": "Veg Pongal", "quantity": 22, "price": 30},
+    {"name": "Ghee Pongal", "quantity": 20, "price": 35},
+    {"name": "Poori Masala", "quantity": 30, "price": 35},
+    {"name": "Chole Poori", "quantity": 25, "price": 40},
+    {"name": "Veg Meals", "quantity": 18, "price": 80},
+    {"name": "Special Meals", "quantity": 20, "price": 100},
+    {"name": "Mini Meals", "quantity": 24, "price": 60},
+
+    {"name": "Veg Fried Rice", "quantity": 28, "price": 90},
+    {"name": "Egg Fried Rice", "quantity": 26, "price": 100},
+    {"name": "Chicken Fried Rice", "quantity": 22, "price": 120},
+    {"name": "Schezwan Fried Rice", "quantity": 21, "price": 110},
+
+    {"name": "Veg Noodles", "quantity": 30, "price": 85},
+    {"name": "Egg Noodles", "quantity": 25, "price": 95},
+    {"name": "Chicken Noodles", "quantity": 20, "price": 110},
+    {"name": "Hakka Noodles", "quantity": 24, "price": 100},
+
+    {"name": "Veg Biryani", "quantity": 27, "price": 100},
+    {"name": "Chicken Biryani", "quantity": 23, "price": 140},
+    {"name": "Egg Biryani", "quantity": 19, "price": 120},
+    {"name": "Paneer Biryani", "quantity": 21, "price": 130},
+
+    {"name": "Plain Parotta", "quantity": 35, "price": 20},
+    {"name": "Egg Parotta", "quantity": 28, "price": 40},
+    {"name": "Chicken Parotta", "quantity": 24, "price": 80},
+
+    {"name": "Chapati", "quantity": 40, "price": 15},
+    {"name": "Butter Chapati", "quantity": 30, "price": 20},
+
+    {"name": "Veg Sandwich", "quantity": 26, "price": 50},
+    {"name": "Grilled Sandwich", "quantity": 22, "price": 70},
+    {"name": "Cheese Sandwich", "quantity": 20, "price": 80},
+
+    {"name": "Veg Burger", "quantity": 30, "price": 60},
+    {"name": "Chicken Burger", "quantity": 25, "price": 90},
+    {"name": "Cheese Burger", "quantity": 22, "price": 100},
+
+    {"name": "Margherita Pizza", "quantity": 18, "price": 150},
+    {"name": "Veg Pizza", "quantity": 20, "price": 170},
+    {"name": "Chicken Pizza", "quantity": 15, "price": 200},
+
+    {"name": "White Sauce Pasta", "quantity": 22, "price": 120},
+    {"name": "Red Sauce Pasta", "quantity": 24, "price": 110},
+
+    {"name": "Spring Roll", "quantity": 28, "price": 80},
+    {"name": "Veg Roll", "quantity": 30, "price": 60},
+    {"name": "Chicken Roll", "quantity": 25, "price": 90},
+
+    {"name": "Tomato Soup", "quantity": 20, "price": 50},
+    {"name": "Sweet Corn Soup", "quantity": 18, "price": 60},
+
+    {"name": "Green Salad", "quantity": 15, "price": 40},
+    {"name": "Fruit Salad", "quantity": 12, "price": 60},
+
+    {"name": "Rava Upma", "quantity": 25, "price": 30},
+    {"name": "Vegetable Upma", "quantity": 20, "price": 35},
+
+    {"name": "Medu Vada", "quantity": 35, "price": 15},
+    {"name": "Sambar Vada", "quantity": 28, "price": 25},
+
+    {"name": "Kesari", "quantity": 22, "price": 20},
+    {"name": "Rava Kesari", "quantity": 18, "price": 25},
+
+    {"name": "Tea", "quantity": 60, "price": 10},
+    {"name": "Coffee", "quantity": 50, "price": 15},
+    {"name": "Boost", "quantity": 30, "price": 20},
+    {"name": "Horlicks", "quantity": 28, "price": 20},
+    {"name": "Milk", "quantity": 40, "price": 15},
+    {"name": "Badam Milk", "quantity": 22, "price": 30},
+
+    {"name": "Lime Juice", "quantity": 35, "price": 20},
+    {"name": "Orange Juice", "quantity": 28, "price": 30},
+    {"name": "Apple Juice", "quantity": 20, "price": 40},
+    {"name": "Water Bottle", "quantity": 80, "price": 20},
+
+    {"name": "Samosa", "quantity": 50, "price": 15},
+    {"name": "Veg Puff", "quantity": 45, "price": 20},
+    {"name": "Egg Puff", "quantity": 40, "price": 25},
+    {"name": "Chicken Puff", "quantity": 35, "price": 35},
+
+    {"name": "French Fries", "quantity": 38, "price": 60},
+    {"name": "Cheese Fries", "quantity": 30, "price": 80},
+
+    {"name": "Ice Cream Vanilla", "quantity": 25, "price": 40},
+    {"name": "Ice Cream Chocolate", "quantity": 28, "price": 50},
+    {"name": "Ice Cream Strawberry", "quantity": 22, "price": 50},
+
+    {"name": "Chocolate Cake", "quantity": 15, "price": 80},
+    {"name": "Black Forest Cake", "quantity": 12, "price": 100}
+  ]
+}
